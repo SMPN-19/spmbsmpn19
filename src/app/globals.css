@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Token desain — lihat DESIGN.md */
+@theme {
+  --color-primary: #0b5fef;
+  --color-primary-hover: #0a4fcc;
+  --color-primary-soft: #eaf1fe;
+  --color-success: #16a34a;
+  --color-success-hover: #15803d;
+  --color-success-soft: #eaf7ef;
+  --color-accent: #f2b705;
+  --color-warning-soft: #fdf0c4;
+  --color-warning-ink: #7a5800;
+  --color-danger: #d92d20;
+  --color-danger-soft: #fef0ef;
+  --color-ink: #2f3031;
+  --color-ink-2: #65696c;
+  --color-ink-3: #8a8f93;
+  --color-line: #e5e7eb;
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-control: 6px;
+  --radius-card: 8px;
+
+  --shadow-card-hover: 0 4px 16px rgb(16 24 40 / 0.06);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(11 95 239 / 0.35);
+  outline-offset: 2px;
+}
+
+/* Pola titik seperti peta titik di Rapor Pendidikan */
+.pola-titik {
+  background-image: radial-gradient(rgb(11 95 239 / 0.14) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
