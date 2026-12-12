@@ -18,7 +18,7 @@ export function Header() {
   const [buka, setBuka] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur supports-[backdrop-filter]:bg-surface/85">
+    <header className="sticky top-0 z-40 print:hidden border-b border-line bg-surface/95 backdrop-blur supports-[backdrop-filter]:bg-surface/85">
       <Kontainer className="flex h-16 items-center justify-between gap-6">
         <Link href="/" aria-label="Beranda SPMB SMPN 19 Makassar" onClick={() => setBuka(false)}>
           <Merek />

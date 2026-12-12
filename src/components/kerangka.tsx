@@ -9,7 +9,7 @@ export function BannerPengumuman({ info }: { info: InfoPublik }) {
   if (!info.tersedia) return null;
   const tutup = !info.dibuka;
   return (
-    <div className={tutup ? "bg-danger-soft text-danger" : "bg-warning-soft text-warning-ink"}>
+    <div className={`print:hidden ${tutup ? "bg-danger-soft text-danger" : "bg-warning-soft text-warning-ink"}`}>
       <Kontainer className="flex items-start gap-2.5 py-2.5 text-sm leading-5">
         {tutup ? <CircleAlert size={18} className="mt-px shrink-0" /> : <Info size={18} className="mt-px shrink-0" />}
         <p>
@@ -32,7 +32,7 @@ export function BannerPengumuman({ info }: { info: InfoPublik }) {
 
 export function Footer({ info }: { info: InfoPublik }) {
   return (
-    <footer className="mt-auto border-t border-line bg-canvas">
+    <footer className="mt-auto border-t border-line bg-canvas print:hidden">
       <Kontainer className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-3">
